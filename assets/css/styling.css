@@ -1,0 +1,352 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    background-color: #ffffff;
+     
+}
+:root{
+    --headingColor:var(#124265);
+    --parargraphColor:var(#444444);
+    --hoverColor:var(#2487ce);
+}
+body p{
+     font-family: "Raleway", sans-serif;
+}
+body h1, h2, h3, h4, h5, h6{
+    color: #124265;
+}
+header {
+    min-height: 100vh;
+    background-image: url('../images/1.jpg');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav-link{
+    font-size: 18px;
+}
+.nav-link:hover{
+    color: #2487ce;
+}
+.heading1{
+    font-size: 56px;
+    font-weight: 700;
+    color: #124265;
+
+}
+p{
+    color: #444444;
+}
+.hero-btn a{
+    padding: 8px 30px;
+    font-size: 20px;
+}
+.box .carts:hover h5{
+    color: #2487ce;
+    cursor: pointer;
+    transition: all 1s ease;
+}
+.box:hover{
+    cursor: pointer;
+transform: scale(1.1);
+transition: all 0.5s ease;
+}
+
+.box i  {
+color: #2487ce;
+}
+p{
+    color: #444444;
+}
+
+.number{
+    color: #2487ce;
+    font-size: 48px;
+    font-weight: 700;
+}
+.numbers{
+    background-color: #f2f2f2;
+}
+.numbers p{
+    color: #444444;
+    font-size: 15px;
+    
+}
+.box{
+    border: none;
+}
+.images6{
+opacity: 0.5;
+filter: grayscale(1);
+transition: 0.3s;
+}
+.images6:hover{
+    opacity: 1;
+    filter: none;
+    transform:scale(1.1) ;
+    transition: all 1s ease;
+}
+.icons{
+    color: #2487ce;
+}
+.team-img{
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    position:relative;
+    top: -50px;
+    border: 3px solid white;
+}
+.team-paragraph{
+    background-color: #f2f2f2;
+    height: 200px;
+    border-radius: 10px;
+}
+.mem-position{
+    position: relative;
+    top: -40px;
+}
+.members{
+    position: relative;
+    top: -40px;
+}
+.tem-icons{
+    color: #2487ce;
+}
+.services-box{
+    background-color: #f6fafd;
+}
+.Services-card:hover .S-icons-1{
+    color: #ffffff !important;
+    background-color:   #79c5fa !important ;
+    transition: all 1s ease;
+}
+.S-icons-1{
+    background-color: #f1f1f1 !important;
+}
+
+.S-icons-2{
+    background-color: #f1f1f1 !important;
+}
+.Services-card:hover .S-icons-2{
+color: #ffffff !important;
+transition: all 1s ease;
+background-color: rgb(214, 144, 14) !important;
+}
+.S-icons-3{
+    background-color: #f1f1f1 !important;
+}
+.Services-card:hover .S-icons-3{
+color: #ffffff !important;
+transition: all 1s ease;
+background-color:  rgb(136, 130, 130) !important;
+}
+.S-icons-4{
+    background-color: #f1f1f1 !important;
+    color: olive !important;
+}
+.Services-card:hover .S-icons-4{
+color: #ffffff !important;
+transition: all 1s ease;
+background-color:olive !important ;
+}
+.S-icons-5{
+    background-color: #f1f1f1 !important;
+}
+
+.Services-card:hover .S-icons-5{
+color: #ffffff !important;
+transition: all 1s ease ;
+background-color: #2487ce !important;}
+
+
+.S-icons-6{
+    background-color: #f1f1f1 !important;
+}
+.Services-card:hover .S-icons-6{
+color: #ffffff !important;
+transition: all 1s ease ;
+background-color:rgb(236, 135, 135) !important ;}
+
+.Call-To-Action{
+    background-color: #2487ce;
+}
+.cal-btn{
+    background-color: #2487ce;
+    border: 3px solid white;
+    font-size: 17px;
+    padding-left: 45px;
+    padding-right: 45px;
+}
+.cal-btn:hover{
+    background-color: #79c5fa;
+    border: 3px solid white;
+}
+.Services-card{
+    background-color: #ffffff;
+}
+.portfolio-img5{
+    position: relative;
+    top: -120px;
+}
+.portfolio-img4{
+position: relative;
+top: -152px;
+}
+.portfolio-img7{
+    position: relative;
+    top: -445px;
+}
+.portfolio-img8{
+    position: relative;
+    top: -425px;
+}
+.portfolio-img9{
+    position: relative;
+    top: -110px;
+}
+
+.main-portfolio{
+    height: 1120px;
+
+}
+.port-main{
+    position: relative;
+
+}
+
+.team-h{
+    font-size: 18px;
+    font-weight: 700;
+    font-family: "Raleway", sans-serif ;
+    color: #124265;
+}
+.team-p{
+    font-size: 14px;
+    color: #444444;
+}
+.team-icons{
+position: absolute;
+width: 100%;
+bottom: 100px;
+
+}
+.Port-child{
+    opacity: 0;
+
+    width: 100%;
+    position: absolute;
+    bottom: 1;
+    background-color: #ffffff !important;
+}
+.Port-main:hover .Port-child{
+    opacity: 1;
+    width: 100%;
+    position: absolute;
+    transition: all 1s ease;
+
+}
+.p-link a {
+    color: #444444 !important;
+}
+.p-link a:hover{
+    color: #2487ce !important;
+}
+
+.team-card:hover.team-icons{
+    opacity: 1;
+
+}
+.btn-plan:hover {
+  background-color: #0575c5;
+  color: #ffffff;
+  border: #0575c5;
+  transition: all 1s ease;
+
+}
+.team-icons{
+    opacity: 0;
+}
+.team-image{
+    position: relative;
+
+}
+.footer-icons i:hover{
+
+    background-color: #2388d0 ;
+    color: #ffffff !important;
+}
+.footer-icons i{
+    color: #2388d0;
+    border: 1px solid #2388d0 !important;
+}
+.map{
+    width: 100% !important;
+    height: 300px !important;
+}
+.pricing-h3{
+    position: relative;
+    top: -35px;
+    
+}
+.uesful-link p a {
+    color: #444444
+}
+
+.uesful-link p:hover a{
+    color: #2487ce
+}
+
+.acent{
+    background-color:#2487ce ;
+    color: #ffffff;
+}
+.Address{
+    position: relative;
+    top: -6;
+}
+.Message-btn{
+background-color: #2487ce;
+margin: 10px 15px;
+color: #ffffff;
+}
+.Message-btn:hover{
+    background-color: #5294c3;
+    color: #ffffff;
+}
+.Message{
+    height: 130px !important;
+    
+}
+.contact-icon i{
+    background-color: #2487ce;
+ 
+    color: #ffffff;
+}
+#asked{
+    background-color:#f6fafd ;
+}
+.hover-icons:hover .team-icons{
+opacity: 1;
+transition: all 1s ease;
+
+}
+.team-icons i:hover {
+    background-color: #5da1d1 !important;
+    transition: all 0.5s ease;
+    color:#ffffff;
+}
+.Port-child i:hover{
+    color: #2487ce !important;
+    transition: all 0.5 easee;
+}
+.cnect-us {
+    height: 750px;
+    
+}
+
+
+
+
+
+
